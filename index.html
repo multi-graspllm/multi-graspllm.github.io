@@ -138,6 +138,12 @@ p {
             <span class="author-block"><sup>5</sup>Hong Kong University of Science and Technology </span>
           </div>
 
+          <div class="has-text-centered">
+            <span class="corl-venue-pill">
+              <i class="fas fa-award"></i> Accepted to CoRL 2026 (Conference on Robot Learning)
+            </span>
+          </div>
+
           <div class="column has-text-centered">
             <div class="publication-links">
               <span class="link-block">
@@ -177,10 +183,10 @@ p {
             </div>
 
             <div class="pro-banner">
-              <span class="pro-banner-badge">New Release · 2026.12 · 30× Scale Upgrade</span>
+              <span class="pro-banner-badge">Accepted to CoRL 2026 · New 30× Pro Open-Source Release</span>
               <h2>Multi-GraspLLM-Pro &amp; Multi-GraspSet-16M-pro Are Now Open-Source!</h2>
               <p>
-                We scale Multi-GraspSet by <strong>&gt;30×</strong> to <strong>61,470 multi-part 3D objects</strong> and <strong>16.64M NVIDIA Isaac Sim 6.2-verified grasps</strong> across <strong>5 robotic hands</strong> (Shadow, Allegro, Barrett, Jaco, Panda), paired with our modular <strong>Multi-GraspLLM-Pro</strong> codebase (pluggable Utonia / Point-BERT + Qwen3.5 0.8B–9B / Vicuna-7B + 12L DiT FM+AR256) and pretrained <strong>0.8B</strong> weights.
+                Following our <strong>CoRL 2026</strong> paper (<code>arXiv:2412.08468</code>), we release a next-generation open-source upgrade that scales Multi-GraspSet by <strong>&gt;30×</strong> to <strong>61,470 multi-part 3D objects</strong> and <strong>16.64M NVIDIA Isaac Sim 6.2-verified grasps</strong> across <strong>5 robotic hands</strong>, paired with a modernized modular codebase and pretrained <strong>0.8B</strong> weights. <em>(Note: Pro introduces architecture, dataset, and evaluation upgrades beyond the CoRL 2026 paper; see details below.)</em>
               </p>
               <div class="pro-banner-actions">
                 <a class="pro-banner-btn primary" href="#pro-release">
@@ -241,6 +247,16 @@ p {
         <p style="color: #475569; font-size: 0.98rem;">
           A Plug-and-Play Multimodal Foundation Framework &amp; 16M Physically-Verified Dataset for Multi-Embodiment Semantic Dexterous Grasping
         </p>
+      </div>
+
+      <div class="pro-diff-note">
+        <strong>Note on Differences from the CoRL 2026 Paper (<code>arXiv:2412.08468</code>):</strong>
+        <strong>Multi-GraspLLM-Pro</strong> and <strong>Multi-GraspSet-16M-pro</strong> constitute a post-paper, next-generation open-source upgrade rather than a verbatim reproduction of the original paper implementation. Key differences include:
+        <ul>
+          <li><strong>Dataset &amp; Physics Verification:</strong> Scales from <code>Multi-GraspSet v1</code> (2.1K objects / 500K grasps) to <strong>61,470 objects / 16.64M grasps</strong> across 5 hands verified in <strong>NVIDIA Isaac Sim 6.2</strong>, with direct per-point part labels, 3-variant natural-language paraphrases (<code>[v0, v1, v2]</code>), and strict cross-split decontamination.</li>
+          <li><strong>Model Architecture &amp; Inference:</strong> Extends the paper's <code>Point-BERT + Vicuna-7B + discrete grasp bin tokens</code> design to a plug-and-play <strong><code>Utonia</code> (PTv3) + <code>Qwen3.5 (0.8B–9B)</code> + 12-layer DiT Flow-Matching (with auxiliary <code>AR256</code> supervision)</strong> framework and pure point-cloud <strong>Best-of-12 Consensus-Medoid</strong> test-time guidance (while still supporting <code>Point-BERT</code> and <code>Vicuna-7B</code> as swappable backbones).</li>
+          <li><strong>Evaluation Protocol:</strong> Benchmark numbers reported in the Pro tables below are measured on the new decontaminated Clean-500 Isaac Sim 6.2 suite and are therefore not directly comparable to the original CoRL 2026 paper tables.</li>
+        </ul>
       </div>
 
       <div class="pro-kpi-grid">
@@ -429,7 +445,7 @@ p {
       </div>
     </div>
 
-    <div class="pro-section-divider">Original Multi-GraspLLM (arXiv:2412.08468) Overview &amp; Real-World Experiments</div>
+    <div class="pro-section-divider">Original CoRL 2026 Paper — Multi-GraspLLM (arXiv:2412.08468) &amp; Real-World Experiments</div>
   </div>
 </section>
 
