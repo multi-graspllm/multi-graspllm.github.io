@@ -100,6 +100,9 @@ p {
           More Research
         </a>
         <div class="navbar-dropdown">
+          <a class="navbar-item" href="#pro-release">
+            Multi-GraspLLM-Pro (16M Release)
+          </a>
           <a class="navbar-item" href="https://arxiv.org/abs/2410.08901">
             SegGrasp
           </a>
@@ -124,7 +127,7 @@ p {
             <span class="author-block"><a href="https://scholar.google.com/citations?user=YI0sRroAAAAJ&hl=zh-CN&oi=ao">Tiancai Wang</a><sup>4</sup>,</span>
             <span class="author-block"><a href="https://ece.hkust.edu.hk/pingtan">Ping Tan</a><sup>5</sup>,</span>
             <span class="author-block"><a href="">Hongan Wang</a><sup>1</sup>,</span>
-            <span class="author-block"><a href="https://www.idengxm.com/">Xiaoming Deng</a><sup>1✝</span></sup></span>
+            <span class="author-block"><a href="https://www.idengxm.com/">Xiaoming Deng</a><sup>1✝</sup></span>
           </div>
 
           <div class="is-size-5 publication-authors">
@@ -143,21 +146,56 @@ p {
                   <span>arXiv</span>
                 </a>
               </span>
-              
+
+              <span class="link-block">
+                <a href="https://github.com/a1885199500-lgtm/Multi-GraspLLM-Pro" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fab fa-github"></i></span>
+                  <span>Code (Pro)</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href="https://huggingface.co/datasets/RoboMatrix/Multi-GraspSet-16M-pro" class="external-link button is-normal is-rounded is-pro-blue">
+                  <span class="icon"><i class="fas fa-database"></i></span>
+                  <span>Dataset 16M-pro</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href="https://huggingface.co/lhslhslhs/Multi-GraspLLM-Pro-0.8B" class="external-link button is-normal is-rounded is-pro-teal">
+                  <span class="icon"><i class="fas fa-cube"></i></span>
+                  <span>Model 0.8B</span>
+                </a>
+              </span>
+
               <span class="link-block">
                 <a href="https://huggingface.co/datasets/LHS-LHS/Multi-GraspSet" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon"><i class="far fa-images"></i></span>
-                  <span>DataSet</span>
+                  <span>Dataset v1</span>
                 </a>
               </span>
-              <!-- <span class="link-block">
-                <a href="https://github.com/multi-graspllm/Multi-GraspLLM" class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fab fa-github"></i></span>
-                  <span>Code(Coming Soon)</span>
+            </div>
+
+            <div class="pro-banner">
+              <span class="pro-banner-badge">New Release · 2026.12 · 30× Scale Upgrade</span>
+              <h2>Multi-GraspLLM-Pro &amp; Multi-GraspSet-16M-pro Are Now Open-Source!</h2>
+              <p>
+                We scale Multi-GraspSet by <strong>&gt;30×</strong> to <strong>61,470 multi-part 3D objects</strong> and <strong>16.64M NVIDIA Isaac Sim 6.2-verified grasps</strong> across <strong>5 robotic hands</strong> (Shadow, Allegro, Barrett, Jaco, Panda), paired with our modular <strong>Multi-GraspLLM-Pro</strong> codebase (pluggable Utonia / Point-BERT + Qwen3.5 0.8B–9B / Vicuna-7B + 12L DiT FM+AR256) and pretrained <strong>0.8B</strong> weights.
+              </p>
+              <div class="pro-banner-actions">
+                <a class="pro-banner-btn primary" href="#pro-release">
+                  <i class="fas fa-chart-line"></i> Explore Pro Release &amp; Scaling
                 </a>
-              </span> -->
-
-
+                <a class="pro-banner-btn secondary" href="https://huggingface.co/datasets/RoboMatrix/Multi-GraspSet-16M-pro" target="_blank" rel="noopener">
+                  <i class="fas fa-database"></i> 16M Dataset (HF)
+                </a>
+                <a class="pro-banner-btn secondary" href="https://github.com/a1885199500-lgtm/Multi-GraspLLM-Pro" target="_blank" rel="noopener">
+                  <i class="fab fa-github"></i> Pro Codebase
+                </a>
+                <a class="pro-banner-btn secondary" href="https://huggingface.co/lhslhslhs/Multi-GraspLLM-Pro-0.8B" target="_blank" rel="noopener">
+                  <i class="fas fa-cube"></i> 0.8B Weights (HF)
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -195,6 +233,206 @@ p {
     </div>
   </div>
 </section> -->
+<section class="section" id="pro-release" style="padding-top: 1.5rem; padding-bottom: 1rem;">
+  <div class="container is-max-desktop">
+    <div class="pro-showcase-card">
+      <div class="has-text-centered" style="margin-bottom: 1.25rem;">
+        <h2 class="title is-3" style="margin-bottom: 0.4rem;">Multi-GraspLLM-Pro &amp; Multi-GraspSet-16M-pro</h2>
+        <p style="color: #475569; font-size: 0.98rem;">
+          A Plug-and-Play Multimodal Foundation Framework &amp; 16M Physically-Verified Dataset for Multi-Embodiment Semantic Dexterous Grasping
+        </p>
+      </div>
+
+      <div class="pro-kpi-grid">
+        <div class="pro-kpi">
+          <div class="pro-kpi-value accent">16.64M</div>
+          <div class="pro-kpi-label">Isaac Sim 6.2-Verified Grasps</div>
+        </div>
+        <div class="pro-kpi">
+          <div class="pro-kpi-value">61,470</div>
+          <div class="pro-kpi-label">Multi-Part 3D Objects (30×)</div>
+        </div>
+        <div class="pro-kpi">
+          <div class="pro-kpi-value">5 Hands</div>
+          <div class="pro-kpi-label">Shadow · Allegro · Barrett · Jaco · Panda</div>
+        </div>
+        <div class="pro-kpi">
+          <div class="pro-kpi-value accent">59.8%</div>
+          <div class="pro-kpi-label">Avg SOTA SR (Pure Point Cloud)</div>
+        </div>
+      </div>
+
+      <div class="pro-figure-box">
+        <img src="./static/picture/pro/pro_diversity_15x10_preview.jpg" alt="Multi-GraspSet-16M-pro 15x10 Diversity Mosaic" />
+        <p class="pro-figure-caption">
+          <strong>Multi-GraspSet-16M-pro Diversity Mosaic (15×10):</strong> 150 distinct multi-part 3D objects paired with Isaac Sim 6.2-verified grasps across all 5 robotic embodiments, 8,192×3 fp16 metric point clouds, direct per-point part labels, and 3-granularity instructions (<code>HIGH</code> / <code>MID</code> / <code>LOW</code>).
+        </p>
+      </div>
+
+      <div class="columns is-variable is-4" style="margin-bottom: 0.5rem;">
+        <div class="column is-half">
+          <div class="pro-figure-box" style="margin-bottom: 0;">
+            <img src="./static/picture/pro/pro_hero_5hands_5x4.png" alt="5 Robotic Embodiments Close-Up Showcase" />
+            <p class="pro-figure-caption">
+              <strong>Cross-Embodiment Coverage (5×4):</strong> Unified continuous pose generation across Shadow (22-DoF), Allegro (16-DoF), Barrett (8-DoF), Jaco (3-DoF), and Franka Panda.
+            </p>
+          </div>
+        </div>
+        <div class="column is-half">
+          <div class="pro-figure-box" style="margin-bottom: 0;">
+            <img src="./static/picture/pro/pro_same_obj_multipart_4x5.png" alt="Same-Object Multi-Part Functional Control" />
+            <p class="pro-figure-caption">
+              <strong>Same-Object Multi-Part Control (4×5):</strong> Identical objects grasped on distinct semantic functional parts (color-coded) across all 5 hands.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="title is-4" style="margin-top: 1.5rem; margin-bottom: 0.75rem;">Data &amp; Model Scaling on Decontaminated Clean-500 Benchmarks</h3>
+      <p style="color: #475569; font-size: 0.93rem; margin-bottom: 1rem;">
+        Evaluated on strictly decontaminated blind benchmarks (<code>eval_seen</code>: 945 unseen objects across seen categories; <code>eval_unseen</code>: 678 objects across 17 held-out categories) under <strong>NVIDIA Isaac Sim 6.2</strong> with <strong>100% pure point-cloud inference</strong> (zero object mesh at test time).
+      </p>
+
+      <div class="pro-figure-box">
+        <img src="./static/picture/pro/scaling_curves.png" alt="Multi-GraspLLM-Pro Data Scaling and Model Scaling Curves" />
+        <p class="pro-figure-caption">
+          <strong>Data &amp; Model Scaling:</strong> (A) Scaling 12× from <code>mini</code> to <code>pro</code> boosts Unseen SR by <strong>+12.6 pp</strong> (50.6% → 63.2%), Unseen Joint Phys+Sem by <strong>+13.5 pp</strong>, and Noisy-2mm by <strong>+7.6 pp</strong>. (B) Every <code>Utonia + Qwen3.5</code> scale outperforms <code>Point-BERT + Vicuna-7B</code>, reaching <strong>59.8%</strong> Avg SOTA SR and <strong>49.5%</strong> Avg Raw SR at <code>9B</code>.
+        </p>
+      </div>
+
+      <h4 class="title is-5" style="margin-top: 1.25rem; margin-bottom: 0.5rem;">Full <code>pro</code> Benchmark (60K Objects · 16.03M Verified Grasps)</h4>
+      <div class="pro-table-wrap">
+        <table class="pro-table">
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th class="num">Seen SOTA SR (Joint)</th>
+              <th class="num">Unseen SOTA SR (Joint)</th>
+              <th class="num">Avg SR</th>
+              <th class="num">Unseen Noisy-2mm</th>
+              <th class="num">Seen Func (Strict / Soft30)</th>
+              <th class="num">Unseen Func (Strict / Soft30)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>Point-BERT + Vicuna-7B</code></td>
+              <td class="num">56.2% (48.0%)</td>
+              <td class="num">54.0% (38.5%)</td>
+              <td class="num">55.1%</td>
+              <td class="num">37.6%</td>
+              <td class="num">54.8% / 68.3%</td>
+              <td class="num">47.9% / <strong>58.5%</strong></td>
+            </tr>
+            <tr class="pro-row-highlight">
+              <td><code>Utonia + Qwen3.5-0.8B</code> (<a href="https://huggingface.co/lhslhslhs/Multi-GraspLLM-Pro-0.8B" target="_blank" rel="noopener">Weights</a>)</td>
+              <td class="num">58.2% (<strong>50.5%</strong>)</td>
+              <td class="num">59.2% (41.8%)</td>
+              <td class="num">58.7%</td>
+              <td class="num"><strong>54.8%</strong></td>
+              <td class="num">55.6% / 69.0%</td>
+              <td class="num">47.7% / 57.7%</td>
+            </tr>
+            <tr>
+              <td><code>Utonia + Qwen3.5-2B</code></td>
+              <td class="num">54.6% (45.6%)</td>
+              <td class="num"><strong>63.2% (47.8%)</strong></td>
+              <td class="num">58.9%</td>
+              <td class="num">52.4%</td>
+              <td class="num">56.4% / 67.9%</td>
+              <td class="num">50.6% / 58.0%</td>
+            </tr>
+            <tr>
+              <td><code>Utonia + Qwen3.5-4B</code></td>
+              <td class="num">57.2% (47.8%)</td>
+              <td class="num">59.6% (47.0%)</td>
+              <td class="num">58.4%</td>
+              <td class="num">46.0%</td>
+              <td class="num">55.5% / 66.6%</td>
+              <td class="num"><strong>50.8%</strong> / 58.4%</td>
+            </tr>
+            <tr>
+              <td><code>Utonia + Qwen3.5-9B</code></td>
+              <td class="num"><strong>60.0%</strong> (47.8%)</td>
+              <td class="num">59.6% (45.6%)</td>
+              <td class="num"><strong>59.8%</strong></td>
+              <td class="num">51.2%</td>
+              <td class="num"><strong>56.6% / 70.3%</strong></td>
+              <td class="num">46.6% / 57.5%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="title is-5" style="margin-top: 1.25rem; margin-bottom: 0.5rem;">Controlled Component Ablations on <code>mini</code> (5K Objects · 1.37M Grasps, <code>Qwen3.5-2B</code>)</h4>
+      <div class="pro-table-wrap" style="margin-bottom: 0;">
+        <table class="pro-table">
+          <thead>
+            <tr>
+              <th>Configuration</th>
+              <th class="num">Seen SOTA SR (Joint)</th>
+              <th class="num">Unseen SOTA SR (Joint)</th>
+              <th class="num">Avg SR</th>
+              <th class="num">Avg Raw SR</th>
+              <th class="num">Seen Func (Strict / Soft30)</th>
+              <th class="num">Unseen Func (Strict / Soft30)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>No-3D Blind</code> (zero 3D tokens)</td>
+              <td class="num">45.4% (37.0%)</td>
+              <td class="num">36.2% (23.6%)</td>
+              <td class="num">40.8%</td>
+              <td class="num">30.9%</td>
+              <td class="num">47.5% / 58.4%</td>
+              <td class="num">40.1% / 48.6%</td>
+            </tr>
+            <tr>
+              <td><code>Point-BERT</code> (Unfrozen)</td>
+              <td class="num">48.4% (<strong>40.4%</strong>)</td>
+              <td class="num"><strong>51.8% (39.2%)</strong></td>
+              <td class="num">50.1%</td>
+              <td class="num">40.5%</td>
+              <td class="num">51.9% / 62.8%</td>
+              <td class="num">40.8% / 50.7%</td>
+            </tr>
+            <tr>
+              <td><code>Utonia</code> (Frozen)</td>
+              <td class="num">49.4% (<strong>40.4%</strong>)</td>
+              <td class="num">50.6% (37.1%)</td>
+              <td class="num">50.0%</td>
+              <td class="num">39.4%</td>
+              <td class="num">50.0% / 59.7%</td>
+              <td class="num">42.6% / 51.7%</td>
+            </tr>
+            <tr>
+              <td><code>Utonia</code> (Unfrozen · <code>Pure-FM</code>)</td>
+              <td class="num">47.2% (36.5%)</td>
+              <td class="num">51.4% (34.5%)</td>
+              <td class="num">49.3%</td>
+              <td class="num">42.0%</td>
+              <td class="num"><strong>55.3%</strong> / 63.3%</td>
+              <td class="num">41.8% / 53.3%</td>
+            </tr>
+            <tr class="pro-row-highlight">
+              <td><code>Utonia</code> (Unfrozen · <code>FM+AR256</code>)</td>
+              <td class="num"><strong>52.4% (40.4%)</strong></td>
+              <td class="num">50.6% (34.3%)</td>
+              <td class="num"><strong>51.5%</strong></td>
+              <td class="num"><strong>43.4%</strong></td>
+              <td class="num">48.3% / <strong>65.1%</strong></td>
+              <td class="num"><strong>44.7% / 55.7%</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pro-section-divider">Original Multi-GraspLLM (arXiv:2412.08468) Overview &amp; Real-World Experiments</div>
+  </div>
+</section>
+
 <section class="section">
   <div class="container is-max-desktop">
     <!-- 图片 -->
