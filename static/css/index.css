@@ -369,21 +369,14 @@ body {
   color: #ffffff;
 }
 .corl-venue-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  margin-top: 0.75rem;
-  margin-bottom: 0.35rem;
-  padding: 0.38rem 1.05rem;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
-  border: 1px solid #f59e0b;
-  color: #92400e;
+  display: inline-block;
+  margin-top: 0.45rem;
+  margin-bottom: 0.25rem;
+  color: #475569;
   font-family: 'Google Sans', sans-serif;
-  font-size: 1.02rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.16);
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
 .pro-diff-note {
   background: #fffbeb;
